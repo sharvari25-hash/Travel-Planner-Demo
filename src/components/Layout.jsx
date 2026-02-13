@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, Facebook, Instagram, Linkedin, Twitter } from 'lucide-react';
 import { cn } from '../lib/utils';
@@ -283,7 +283,12 @@ const Footer = () => {
       </div>
 
       <div className="max-w-[1240px] mx-auto px-4 mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p className="text-sm">© 2026 WanderWise. All rights reserved.</p>
+        <div className="text-center md:text-left">
+          <p className="text-sm">(c) 2026 WanderWise. All rights reserved.</p>
+          <p className="text-xs text-gray-300 mt-1">
+            Developed by Alfiya Abshar Sheikh, Priyanka Tripathy, Ranganatha, Sharvari Karnase, and Swaranjali Prabhakar Kamble.
+          </p>
+        </div>
         <div className="flex gap-6">
           <Facebook size={20} className="hover:text-accent cursor-pointer" />
           <Instagram size={20} className="hover:text-accent cursor-pointer" />
@@ -308,3 +313,4 @@ const Layout = ({ children }) => {
 };
 
 export default Layout;
+
